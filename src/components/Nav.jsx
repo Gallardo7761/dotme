@@ -1,6 +1,10 @@
 import { NavLink, useNavigate } from 'react-router-dom';
 
-const links = [['/', 'Inicio'], ['/proyectos', 'Proyectos']];
+const links = [
+  ['/', 'Inicio'],
+  ['/proyectos', 'Proyectos'],
+  ['https://cdn.killobyte.es/files/cv.pdf', 'CV']
+];
 
 export default function Nav() {
   const navigate = useNavigate();
